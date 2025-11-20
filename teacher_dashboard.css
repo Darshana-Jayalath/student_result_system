@@ -1,0 +1,26 @@
+body {font-family: Arial, sans-serif; background:#f5f7fa; margin:0;}
+.container {width:90%; max-width:1100px; margin:2rem auto;}
+header {background:#007BFF;color:#fff;padding:1rem 0;}
+header .container {display:flex; justify-content:space-between; align-items:center;}
+header .logo {font-size:1.8rem; font-weight:bold;}
+header nav ul {list-style:none; display:flex; gap:1rem;}
+header nav ul li a {color:#fff; text-decoration:none; padding:0.5rem 1rem; border-radius:4px; transition:0.3s;}
+header nav ul li a:hover {background: rgba(255,255,255,0.2);}
+.section {background:#fff; padding:2rem; margin-top:2rem; border-radius:8px; box-shadow:0 6px 10px rgba(0,0,0,0.05);}
+h2 {color:#007BFF; margin-bottom:1rem; text-align:center;}
+form.form-inline {display:flex; flex-wrap:wrap; justify-content:center; gap:1rem; margin-bottom:1.5rem;}
+form.form-inline input, form.form-inline select {padding:0.5rem 1rem; border-radius:4px; border:1px solid #ccc; outline:none; min-width:150px;}
+form.form-inline input:focus, form.form-inline select:focus {border-color:#007BFF;}
+form.form-inline button {padding:0.5rem 1.5rem; background:#007BFF;color:#fff;border:none;border-radius:4px;cursor:pointer; transition:0.3s;}
+form.form-inline button:hover {background:#0056b3;}
+table {width:100%; border-collapse:collapse; margin-top:1rem;}
+table th, table td {padding:0.75rem; text-align:center; border:1px solid #ddd;}
+table thead {background:#007BFF;color:#fff;}
+table tbody tr:nth-child(even){background:#f9f9f9;}
+table tbody tr:hover{background: rgba(0,123,255,0.1);}
+.btn{display:inline-block;padding:0.5rem 1rem;background:#007BFF;color:#fff;text-decoration:none;border-radius:4px;transition:0.3s;}
+.btn:hover{background:#0056b3;}
+.btn.delete{background:#dc3545;}
+.btn.delete:hover{background:#a71d2a;}
+.login-container{max-width:400px;margin:5rem auto;padding:2rem;background:#fff;border-radius:8px;box-shadow:0 6px 10px rgba(0,0,0,0.05);}
+.error{color:#dc3545;text-align:center;margin-bottom:1rem;}

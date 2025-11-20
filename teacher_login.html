@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Login</title>
+    <link rel="stylesheet" href="teacher_login.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">University Results</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#vision">Vision & Mission</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a class="active" href="teacher_login.html">Teachers</a></li>
+                    <li><a href="result.php">Result</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Login Section -->
+    <section class="login-section">
+        <div class="container">
+            <h2>Teacher Login</h2>
+            <form action="teacher_auth.php" method="post" class="login-form">
+                <input type="email" name="gmail" placeholder="Enter Gmail" required>
+                <input type="password" name="password" placeholder="Enter Password" required>
+                <button type="submit" name="login">Login</button>
+            </form>
+            <p class="forgot"><a href="forgot_password.php">Forgot Password?</a></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 University Results. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
