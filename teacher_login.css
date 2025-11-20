@@ -1,19 +1,166 @@
-body {font-family: Arial, sans-serif; background:#f5f7fa; margin:0;}
-header {background:#007BFF; color:#fff; padding:1rem 0;}
-header .container {display:flex; justify-content:space-between; align-items:center;}
-header .logo {font-size:1.8rem; font-weight:bold;}
-header nav ul {list-style:none; display:flex; gap:1rem; margin:0; padding:0;}
-header nav ul li a {color:#fff; text-decoration:none; padding:0.5rem 1rem; border-radius:4px; transition:0.3s;}
-header nav ul li a.active, header nav ul li a:hover {background: rgba(255,255,255,0.2);}
-.login-section {display:flex; justify-content:center; align-items:center; min-height:80vh;}
-.login-section .container {background:#fff; padding:2rem; border-radius:8px; box-shadow:0 6px 15px rgba(0,0,0,0.1); width:100%; max-width:400px;}
-.login-section h2 {color:#007BFF; text-align:center; margin-bottom:1.5rem;}
-.login-form {display:flex; flex-direction:column; gap:1rem;}
-.login-form input {padding:0.75rem 1rem; border:1px solid #ccc; border-radius:4px; outline:none;}
-.login-form input:focus {border-color:#007BFF;}
-.login-form button {padding:0.75rem 1rem; background:#007BFF; color:#fff; border:none; border-radius:4px; cursor:pointer; transition:0.3s;}
-.login-form button:hover {background:#0056b3;}
-.forgot {text-align:center; margin-top:1rem;}
-.forgot a {color:#007BFF; text-decoration:none;}
-.forgot a:hover {text-decoration:underline;}
-footer {background:#007BFF; color:#fff; text-align:center; padding:1rem 0; margin-top:2rem;}
+/* General Reset (from first design) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #007BFF;
+    color: #fff;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+header nav ul li a.active,
+header nav ul li a:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* Login Section */
+.login-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: 40px 0;
+}
+
+.login-section .container {
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.login-section h2 {
+    color: #007BFF;
+    text-align: center;
+    margin-bottom: 1.8rem;
+    font-size: 1.7rem;
+}
+
+/* Login Form */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+}
+
+.login-form input {
+    padding: 0.85rem 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.3s;
+    font-size: 1rem;
+}
+
+.login-form input:focus {
+    border-color: #007BFF;
+    box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+}
+
+.login-form button {
+    padding: 0.85rem 1rem;
+    background: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.login-form button:hover {
+    background: #0056b3;
+}
+
+/* Forgot Password */
+.forgot {
+    text-align: center;
+    margin-top: 1.2rem;
+}
+
+.forgot a {
+    color: #007BFF;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.forgot a:hover {
+    text-decoration: underline;
+}
+footer {
+    background: #000;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: auto; /* PUSH FOOTER TO BOTTOM */
+}
+
+
+/* Animation (from first CSS) */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .login-section .container {
+        padding: 2rem;
+    }
+    header nav ul {
+        gap: 10px;
+    }
+}
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
